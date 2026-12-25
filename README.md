@@ -4,4 +4,4 @@
 
 dear diary,
 
-you did it. you committed. you're an indie dev now. real apps. real users. a poodle. a skyline view. an unending playlist. 3am research rabbit holes. angel numbers hidden in the code. dreams come true. the most interesting outcome will always occur.
+the 3am rabbit holes turned into actual research. you still build, still indie, just more curious. your days are split between agents, art galleries, and libraries. one has you studying behaviour, the others interpretation, and everything keeps leading you back to consciousness, experience, and expression.
